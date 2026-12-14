@@ -1,0 +1,15 @@
+.terminal-nav {
+    /*background-image: url(/assets/bg/WhiteNeurons.gif);*/
+    padding-left: 1em;
+    padding-right: 1em;
+    margin-top: 1em;
+}
+main {
+    padding-left: 1em;
+    padding-right: 1em;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+.container {
+    box-shadow: -10px 10px 5px grey, 1px -1px white;
+}
